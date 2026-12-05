@@ -1,0 +1,7 @@
+
+ComboBox|179|102 old=[#3 3s] new=#4  diff=[43558 1 2610:3>4] items={0s|1s|2s|3s|4s|5s|6s|7s|8s|9s|10s|11s|12s|13s|14s|15s|16s|17s|18s|19s|20s|21s|22s|23s|24s|25s|26s|27s|28s|29s|30s}
+ComboBox|179|126 old=[#3 3s] new=#4  diff=[43558 1 2612:3>4] items={0s|1s|2s|3s|4s|5s|6s|7s|8s|9s|10s|11s|12s|13s|14s|15s|16s|17s|18s|19s|20s|21s|22s|23s|24s|25s|26s|27s|28s|29s|30s}
+ComboBox|179|150 old=[#2 4] new=#3  diff=[43558 1 2614:2>3] items={2|3|4|5|6|7|8}
+ComboBox|179|174 old=[#5 100ms] new=#6  diff=[43558 1 2616:5>6] items={0ms|20ms|40ms|60ms|80ms|100ms|120ms|140ms|160ms|180ms|200ms|220ms|240ms|260ms|280ms|300ms|320ms|340ms|360ms|380ms|400ms|420ms|440ms|460ms|480ms|500ms|520ms|540ms|560ms|580ms|600ms|620ms|640ms|660ms|680ms|700ms|720ms|740ms|760ms|780ms|800ms|820ms|840ms|860ms|880ms|900ms|920ms|940ms|960ms|980ms|1000ms|1020ms|1040ms|1060ms|1080ms|1100ms|1120ms|1140ms|1160ms|1180ms|1200ms}
+ComboBox|179|198 old=[#1 On] new=#0  diff=[43558 1 2628:1>0] items={Off|On}
+ComboBox|179|246 old=[#0 M-SMS] new=#1  diff=[43558 1 262f:0>1] items={M-SMS|H-SMS|DMR Standard}

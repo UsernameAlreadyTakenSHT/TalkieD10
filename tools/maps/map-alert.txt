@@ -1,0 +1,35 @@
+
+ComboBox|179|126 old=[#0 None] new=#1  diff=[43558 1 261e:0>1] items={None|Ring}
+ComboBox|179|150 old=[#0 Off] new=#1  diff=[43558 1 2620:0>1] items={Off|Digital|Analog|Digital&Analog}
+TextBox|483|150 old=[1500] new=1501  diff=[43558 1 6166:220>221] items={}
+TextBox|571|150 old=[100] new=101  diff=[43558 0 ] items={}
+ComboBox|179|174 old=[#0 Off] new=#1  diff=[43558 1 2622:0>1] items={Off|On}
+TextBox|483|174 old=[600] new=601  diff=[43558 1 616e:88>89] items={}
+TextBox|571|174 old=[100] new=101  diff=[43558 0 ] items={}
+ComboBox|179|198 old=[#0 Off] new=#1  diff=[43558 1 2626:0>1] items={Off|On}
+TextBox|483|198 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|198 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|222 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|222 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|246 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|246 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|155|334 old=[700] new=701  diff=[43558 1 613e:188>189] items={}
+TextBox|243|334 old=[150] new=151  diff=[43558 0 ] items={}
+TextBox|483|334 old=[1900] new=1901  diff=[43558 1 618e:108>109] items={}
+TextBox|571|334 old=[100] new=101  diff=[43558 0 ] items={}
+TextBox|155|358 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|243|358 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|358 old=[800] new=801  diff=[43558 1 6196:32>33] items={}
+TextBox|571|358 old=[100] new=101  diff=[43558 0 ] items={}
+TextBox|155|382 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|243|382 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|382 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|382 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|155|406 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|243|406 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|406 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|406 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|155|430 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|243|430 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|483|430 old=[0] new=1  diff=[43558 0 ] items={}
+TextBox|571|430 old=[0] new=1  diff=[43558 0 ] items={}

@@ -1,0 +1,46 @@
+
+vox 171,102 cur=0 new=2 n=10 diff=[43558 25fa:0>2] items={Off|1|2|3|4|5|6|7|8|9}
+vox 171,126 cur=5 new=7 n=26 diff=[43558 25fc:5>7] items={0.5s|0.6s|0.7s|0.8s|0.9s|1.0s|1.1s|1.2s|1.3s|1.4s|1.5s|1.6s|1.7s|1.8s|1.9s|2.0s|2.1s|2.2s|2.3s|2.4s|2.5s|2.6s|2.7s|2.8s|2.9s|3.0s}
+vox 171,150 cur=0 new=1 n=3 diff=[43558 2624:0>1] items={Built-in Microphone|External Microphone|Both}
+ste 171,102 cur=1 new=3 n=6 diff=[43558 260c:1>3] items={Off|Silent|120 Degree|180 Degree|240 Degree|55HZ}
+ste 171,126 cur=2 new=0 n=3 diff=[43558 260e:2>0] items={Off|55.2Hz|259.2Hz}
+ste 171,150 cur=0 new=1 n=2 diff=[43558 2640:0>1] items={134.4HZ|55HZ}
+psave 171,102 cur=0 new=2 n=5 diff=[43558 25f0:0>2] items={Off|10m|30m|60m|120m}
+psave 171,126 cur=1 new=0 n=2 diff=[43558 25f8:1>0] items={Off|On}
+keys 179,102 cur=1 new=3 n=21 diff=[43558 2600:1>3] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+keys 179,126 cur=11 new=13 n=21 diff=[43558 2602:11>13] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+keys 179,174 cur=13 new=15 n=21 diff=[43558 2604:13>15] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+keys 179,198 cur=14 new=16 n=21 diff=[43558 2606:14>16] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+keys 179,246 cur=0 new=2 n=21 diff=[43558 2608:0>2] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+keys 179,270 cur=0 new=2 n=21 diff=[43558 260a:0>2] items={Off|Voltage|Power Switch|Repeater|Reverse|Digital Encryption|Ana Call|Vox Level|Scan|Emergency Alarm|Monitor|SQ Cancel|Work Alone|Next Zone|Prev Zone|Mic Level|Mic Quality|Repeater Check|Auto Roaming|Key Lock|ANA-DIG switch}
+other 171,102 cur=6 new=8 n=9 diff=[43558 25f2:6>8] items={Off|30s|60s|90s|120s|150s|180s|210s|240s}
+other 515,102 cur=1 new=0 n=2 diff=[43558 262a:1>0] items={Off|On}
+other 515,126 cur=8 new=1 n=9 diff=[43558 262b:8>1] items={Indoors|1|2|3|4|5|6|7|8}
+other 171,150 cur=0 new=2 n=5 diff=[43558 25f6:0>2] items={1|2|3|4|5}
+other 515,150 cur=5 new=7 n=9 diff=[43558 262d:5>7] items={Indoors|1|2|3|4|5|6|7|8}
+other 171,174 cur=5 new=1 n=6 diff=[43558 25fe:5>1] items={1|2|3|4|5|AUTO MIC}
+other 171,198 cur=1 new=0 n=2 diff=[43558 2618:1>0] items={ZONE1 ANALOGIC|ZONE2 DIGIT}
+other 515,222 cur=0 new=1 n=2 diff=[43558 2634:0>1] items={Off|On}
+other 515,246 cur=0 new=1 n=3 diff=[43558 2635:0>1] items={ISO8|ISO7|UNICODE}
+other 171,270 cur=0 new=2 n=5 diff=[43558 261c:0>2] items={Off|1000Hz|1450Hz|1750Hz|2100Hz}
+other 515,294 cur=0 new=1 n=2 diff=[43558 2655:0>1] items={Off|On}
+other 171,318 cur=0 new=1 n=2 diff=[43558 2629:0>1] items={Off|On}
+other 515,318 cur=0 new=1 n=2 diff=[43558 2656:0>1] items={Off|On}
+other 515,342 cur=0 new=1 n=2 diff=[43558 2657:0>1] items={Off|On}
+other 515,366 cur=0 new=1 n=2 diff=[43558 2658:0>1] items={Off|On}
+voice 227,106 cur=1 new=0 n=2 diff=[43558 2641:1>0] items={Off|On}
+voice 555,106 cur=1 new=0 n=2 diff=[43558 264f:1>0] items={Off|On}
+voice 227,130 cur=1 new=0 n=2 diff=[43558 2642:1>0] items={Off|On}
+voice 555,130 cur=1 new=0 n=2 diff=[43558 2650:1>0] items={Off|On}
+voice 227,154 cur=1 new=0 n=2 diff=[43558 2643:1>0] items={Off|On}
+voice 555,154 cur=2 new=0 n=3 diff=[43558 25ee:2>0] items={Off|Key Tone|Broadcast}
+voice 227,178 cur=1 new=0 n=2 diff=[43558 2644:1>0] items={Off|On}
+voice 227,202 cur=1 new=0 n=2 diff=[43558 2645:1>0] items={Off|On}
+voice 227,226 cur=1 new=0 n=2 diff=[43558 2646:1>0] items={Off|On}
+voice 227,250 cur=1 new=0 n=2 diff=[43558 2647:1>0] items={Off|On}
+voice 227,274 cur=1 new=0 n=2 diff=[43558 2648:1>0] items={Off|On}
+voice 227,298 cur=1 new=0 n=2 diff=[43558 2649:1>0] items={Off|On}
+voice 227,322 cur=1 new=0 n=2 diff=[43558 264b:1>0] items={Off|On}
+voice 227,346 cur=1 new=0 n=2 diff=[43558 264c:1>0] items={Off|On}
+voice 227,370 cur=1 new=0 n=2 diff=[43558 264e:1>0] items={Off|On}
+voice 227,394 cur=1 new=0 n=2 diff=[43558 2632:1>0] items={Off|On}
